@@ -1,0 +1,14 @@
+interface:
+  display_name: 3D 讲题视频提示词
+  short_description: 采用学生常用解法，生成 1.25 倍速、单条不超过 2 分钟的讲题视频提示词
+  default_prompt: 用 $teach-video-prompt 按对应学段的常用方法讲这道题或知识点，生成可复制的中文视频提示词，默认 1.25 倍速，全片不超过
+    120 秒。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
