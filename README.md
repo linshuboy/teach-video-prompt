@@ -5,7 +5,9 @@
 ## 一句话安装
 
 ```bash
-python3 "$HOME/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py" --repo linshuboy/teach-video-prompt --path teach-video-prompt
+npx skills add linshuboy/teach-video-prompt
 ```
 
-安装后可用 `$teach-video-prompt` 调用。
+如果要安装到全局环境，可以加上 `-g`。
+
+安装后可用 `$teach-video-prompt` 调用。仓库中的技能目录由 `skills` CLI 自动发现，无需额外指定子路径。
